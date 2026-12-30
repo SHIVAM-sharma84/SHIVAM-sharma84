@@ -1,105 +1,104 @@
-# 👋 Hi, I'm Shivam Sharma
+# ⚡ SHIVAM SHARMA
 
-\<h3 align="center">   💻 Web Developer | React.js | Python | Flask | MySQL \</h3>
+### `Full Stack Developer` · `Problem Solver` · `Tech Enthusiast`
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;Learning+New+Technologies;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;Learning+New+Technologies;Turning+Ideas+Into+Reality)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00D9FF&center=false&vCenter=true&width=650&lines=Hey%2C+Welcome+to+my+GitHub!;I+Build+Modern+Web+Applications;React.js+%7C+Python+%7C+Flask;Turning+Ideas+Into+Reality+%F0%9F%9A%80)
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 I'm Shivam Sharma, a passionate developer.
-- 🌱 Currently learning and improving my Full Stack Development skills.
-- 💡 Interested in Web Development, APIs, Automation and Database Management.
-- 🔭 Working on real-world projects.
-- 🤝 Interested in collaborating on exciting development projects.
-- ⚡ I believe in learning by building.
+Hello! I'm **Shivam Sharma**, a developer passionate about creating modern, useful and interactive web applications.
 
-## 🛠️ Tech Stack & Tools
+- 💻 Building full-stack web applications.
+- ⚛️ Working with React.js and modern frontend technologies.
+- 🐍 Developing backend applications using Python and Flask.
+- 🗄️ Exploring databases, APIs and application architecture.
+- 🤖 Interested in workflow automation and new technologies.
+- 🎯 Always learning, experimenting and building something new.
 
-### 💻 Languages
+> *"Great things are built one line of code at a time."*
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python](https://skillicons.dev/icons?i=html,css,js,python)" />
-\</p>
+---
 
-### ⚛️ Frontend Development
+## 💻 Technology Arsenal
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap](https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap)" /> \</p>
+### Languages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### ⚙️ Backend Development
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,python](https://skillicons.dev/icons?i=flask,python)" />
-\</p>
+### Backend & Database
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### 🗄️ Database & Tools
+### Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman)" />
-\</p>
-
-### 🤖 Automation
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=n8n](https://skillicons.dev/icons?i=n8n)" />
-\</p>
+---
 
 ## 🚀 Featured Projects
 
-### 📝 Tu-Du – Task Management Application
+### 01. 📝 Tu-Du — Task Management
 
-A simple task management application to organize daily activities.
+A modern task management application designed to organize daily activities, manage tasks and track completion status.
 
-**Technologies:** React.js, Flask, Python, JavaScript.
+**Built with:** React.js · Flask · Python · Axios
 
-🔗 [View Project](https://github.com/SHIVAM-sharma84/Tu-Du)
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SHIVAM-sharma84/Tu-Du)
 
-### 🌍 BhoomiSetu – Land Management Dashboard
+### 02. 🌍 BhoomiSetu — Land Management Dashboard
 
-A dashboard concept for managing land acquisition information, compensation and project data.
+A dashboard concept for land acquisition management, compensation tracking and information visualization.
 
-**Technologies:** React.js, JavaScript, Dashboard UI.
+**Built with:** React.js · JavaScript
 
-### 🛗 Shiva Elevators – Business Website
+### 03. 🛗 Shiva Elevators — Business Website
 
-A business website designed to showcase elevator products and services.
+A modern business website showcasing elevator products, services and company information.
 
-**Technologies:** React.js, Firebase, Tailwind CSS.
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=SHIVAM-sharma84&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SHIVAM-sharma84\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVAM-sharma84&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVAM-sharma84\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-## 🔥 GitHub Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=SHIVAM-sharma84&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SHIVAM-sharma84\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-## 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=SHIVAM-sharma84&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=SHIVAM-sharma84\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-\</p>
-
-## 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SHIVAM-sharma84&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SHIVAM-sharma84\&theme=tokyo-night\&hide_border=true)" />
-\</p>
+**Built with:** React.js · Firebase · Tailwind CSS
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Performance
 
-\<p align="center">   \<a href="[https://github.com/SHIVAM-sharma84](https://github.com/SHIVAM-sharma84)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHIVAM-sharma84&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF)
 
-\<p align="center">   ⭐ Thanks for visiting my profile!   \<br/>   💙 Keep Learning | Keep Building | Keep Growing \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVAM-sharma84&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=SHIVAM-sharma84&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=SHIVAM-sharma84\&label=Profile%20Views\&color=blue\&style=flat)" />
-\</p>
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=SHIVAM-sharma84&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF)
+
+### 🏆 Achievements
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=SHIVAM-sharma84&theme=algolia&no-frame=true&no-bg=true&row=1&column=6)
+
+---
+
+## 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/SHIVAM-sharma84)
+
+[![Profile Views](https://komarev.com/ghpvc/?username=SHIVAM-sharma84&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge)](https://github.com/SHIVAM-sharma84)
+
+---
+
+### 💙 Thanks for visiting my profile!
+
+**Code • Create • Innovate • Repeat**
+
+*Building today what I imagine for tomorrow.* 🚀
