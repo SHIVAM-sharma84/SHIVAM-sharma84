@@ -2,7 +2,7 @@
 
 ### `Full Stack Developer` · `Problem Solver` · `Tech Enthusiast`
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00D9FF&center=false&vCenter=true&width=650&lines=Hey%2C+Welcome+to+my+GitHub!;I+Build+Modern+Web+Applications;React.js+%7C+Python+%7C+Flask;Turning+Ideas+Into+Reality+%F0%9F%9A%80)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00D9FF&width=650&lines=Hey%2C+Welcome+to+my+GitHub!;I+Build+Modern+Web+Applications;React.js+%7C+Python+%7C+Flask;Turning+Ideas+Into+Reality+%F0%9F%9A%80)
 
 ---
 
@@ -18,6 +18,9 @@ Hello! I'm **Shivam Sharma**, a developer passionate about creating modern, usef
 - 🎯 Always learning, experimenting and building something new.
 
 > *"Great things are built one line of code at a time."*
+
+---
+
 ## 💻 Technology Arsenal
 
 ### 👨‍💻 Programming Languages
@@ -51,13 +54,15 @@ Hello! I'm **Shivam Sharma**, a developer passionate about creating modern, usef
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 🧰 Developer Tools
+### 🧰 Developer Tools & Automation
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![N8n](![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white))
+![n8n](https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white)
+
+---
+
 ## 🚀 Featured Projects
 
 ### 01. 📝 Tu-Du — Task Management
@@ -66,7 +71,7 @@ A modern task management application designed to organize daily activities, mana
 
 **Built with:** React.js · Flask · Python · Axios
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SHIVAM-sharma84/Tu-Du)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SHIVAM-sharma84/Tu-Du)
 
 ### 02. 🌍 BhoomiSetu — Land Management Dashboard
 
@@ -100,9 +105,9 @@ A modern business website showcasing elevator products, services and company inf
 
 ## 🤝 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/SHIVAM-sharma84)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SHIVAM-sharma84)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=SHIVAM-sharma84&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge)](https://github.com/SHIVAM-sharma84)
+![Profile Views](https://komarev.com/ghpvc/?username=SHIVAM-sharma84&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge)
 
 ---
 
